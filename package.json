@@ -1,0 +1,17 @@
+{
+  "name": "create-react-stack-monorepo",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "build": "npm run build -w create-react-stack",
+    "dev": "npm run dev -w create-react-stack",
+    "typecheck": "npm run typecheck -w create-react-stack",
+    "start": "npm run start -w create-react-stack"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "name": "create-react-stack",
+  "version": "0.1.0",
+  "description": "Scaffold a modern React + Vite application with TanStack Router, TanStack Query, Tailwind CSS, shadcn/ui, and opinionated DX tooling.",
+  "keywords": [
+    "react",
+    "vite",
+    "typescript",
+    "scaffold",
+    "cli",
+    "create-react-stack",
+    "tanstack",
+    "tailwind",
+    "shadcn"
+  ],
+  "license": "MIT",
+  "author": "",
+  "type": "module",
+  "bin": {
+    "create-react-stack": "./dist/cli.js"
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch",
+    "typecheck": "tsc --noEmit",
+    "start": "node dist/cli.js",
+    "prepublishOnly": "npm run build"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "@clack/prompts": "^0.11.0",
+    "commander": "^14.0.0",
+    "execa": "^9.6.0",
+    "fs-extra": "^11.3.0",
+    "ora": "^8.2.0",
+    "picocolors": "^1.1.1"
+  },
+  "devDependencies": {
+    "@types/fs-extra": "^11.0.4",
+    "@types/node": "^22.15.30",
+    "tsup": "^8.5.0",
+    "typescript": "^5.8.3"
+  }
+}
